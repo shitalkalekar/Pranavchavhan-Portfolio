@@ -1,0 +1,30 @@
+.section-heading {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  max-width: 46rem;
+}
+
+.section-heading--center {
+  margin-inline: auto;
+  text-align: center;
+  align-items: center;
+}
+
+.section-heading__title {
+  font-size: var(--text-h2);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+}
+
+.section-heading__title--lg {
+  font-size: var(--text-h1);
+  line-height: 1.04;
+}
+
+.section-heading__subtitle {
+  font-size: var(--text-body-lg);
+  line-height: 1.6;
+  max-width: 38rem;
+}
